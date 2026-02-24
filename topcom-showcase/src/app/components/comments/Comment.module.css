@@ -1,0 +1,180 @@
+.container {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid #eee;
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.mainForm {
+    margin-bottom: 2rem;
+}
+
+.ratingRow {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.ratingLabel {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #222;
+}
+
+.ratingSelect {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 0.35rem 0.5rem;
+    font-size: 0.9rem;
+    background: #fff;
+}
+
+.ratingSelect:focus {
+    outline: none;
+    border-color: #000;
+}
+
+.textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    resize: vertical;
+    font-family: inherit;
+    margin-bottom: 0.5rem;
+}
+
+.textarea:focus {
+    outline: none;
+    border-color: #000;
+}
+
+.submitBtn {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.submitBtn:hover {
+    background-color: #333;
+}
+
+.loginPrompt {
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 8px;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.empty {
+    text-align: center;
+    color: #999;
+    padding: 2rem 0;
+}
+
+/* Comment Item */
+.commentItem {
+    padding-bottom: 1rem;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.author {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.date {
+    font-size: 0.8rem;
+    color: #999;
+    margin-left: auto;
+}
+
+.rating {
+    font-size: 0.85rem;
+    color: #d47c00;
+    font-weight: 600;
+}
+
+.content {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.actionBtn {
+    background: none;
+    border: none;
+    padding: 0;
+    font-size: 0.8rem;
+    color: #666;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.deleteBtn {
+    color: #dc3545;
+}
+
+/* Nested Children */
+.children {
+    margin-top: 1rem;
+    margin-left: 1.5rem;
+    padding-left: 1rem;
+    border-left: 2px solid #f0f0f0;
+}
+
+.deleted {
+    color: #999;
+    font-style: italic;
+}
+
+.replyForm {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.formFooter {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.cancelBtn {
+    background: none;
+    border: 1px solid #ddd;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}

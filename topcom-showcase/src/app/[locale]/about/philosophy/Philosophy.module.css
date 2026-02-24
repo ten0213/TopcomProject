@@ -1,0 +1,147 @@
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 120px 24px;
+    font-family: var(--font-inter), sans-serif;
+    color: #333;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 120px;
+}
+
+.mainTitle {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.mainSubtitle {
+    font-size: 1.25rem;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.section {
+    margin-bottom: 160px;
+}
+
+.sectionTitle {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.philosophyGrid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.philCard {
+    background-color: #f8f8f8;
+    border-radius: 50%;
+    width: 320px;
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    transition: transform 0.3s ease;
+}
+
+.philCard:hover {
+    transform: scale(1.15);
+    background-color: var(--primary-teal);
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.philTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.philDesc {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: inherit;
+}
+
+.valuesGrid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.valueCard {
+    text-align: center;
+    padding: 24px;
+    border: 1px solid #eee;
+    border-radius: 16px;
+}
+
+.valueTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary-teal);
+    margin-bottom: 16px;
+    display: block;
+}
+
+.valueDesc {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+.principlesList {
+    background-color: #f8f8f8;
+    padding: 60px;
+    border-radius: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.principleItem {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 24px;
+    color: #333;
+}
+
+.principleItem:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 1024px) {
+    .valuesGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .mainTitle {
+        font-size: 2rem;
+    }
+
+    .valuesGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .philCard {
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+        padding: 40px 24px;
+    }
+}

@@ -1,0 +1,183 @@
+.footer {
+    background-color: #fff;
+    padding: 60px 0 40px;
+    border-top: 1px solid #e5e5e5;
+    font-family: var(--font-inter), sans-serif;
+    color: #000;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Upper Section: Links */
+.upper {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.column {
+    flex: 1;
+    min-width: 160px;
+    display: flex;
+    flex-direction: column;
+}
+
+.colTitle {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.linkList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.link {
+    font-size: 0.875rem;
+    color: #555;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.link:hover {
+    color: #000;
+    text-decoration: underline;
+}
+
+/* Lower Section: Business Info */
+.lower {
+    padding-top: 30px;
+    font-size: 0.75rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+.businessInfo {
+    margin-bottom: 20px;
+}
+
+.infoRow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0;
+    margin-bottom: 6px;
+}
+
+.infoLabel {
+    font-weight: 600;
+    color: #333;
+    margin-right: 6px;
+}
+
+.infoVal {
+    color: #666;
+    margin-right: 12px;
+    position: relative;
+    padding-right: 12px;
+}
+
+.infoVal::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 10px;
+    background-color: #ddd;
+}
+
+.infoVal:last-child {
+    padding-right: 0;
+    margin-right: 0;
+}
+
+.infoVal:last-child::after {
+    display: none;
+}
+
+.legalLinks {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 24px;
+}
+
+.legalLinks a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.legalLinks a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    margin-top: 24px;
+    font-size: 0.7rem;
+    color: #888;
+}
+
+@media (max-width: 768px) {
+    .upper {
+        flex-direction: column;
+        gap: 0;
+        padding-bottom: 0;
+        border-bottom: none;
+    }
+
+    .column {
+        width: 100%;
+        border-bottom: 1px solid #f0f0f0;
+        padding: 20px 0;
+    }
+
+    .column:last-child {
+        border-bottom: none;
+    }
+
+    .colTitle {
+        margin-bottom: 12px;
+        font-size: 0.95rem;
+    }
+
+    .linkList {
+        gap: 10px;
+        display: none; /* Can implement accordion later if needed, but for now just show */
+        /* To make it simpler for now without JS accordion, let's keep it visible or just adjust spacing */
+        display: flex;
+    }
+
+    .lower {
+        padding-top: 20px;
+        border-top: 1px solid #e5e5e5;
+    }
+
+    .infoRow {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .infoVal::after {
+        display: none;
+    }
+
+    .legalLinks {
+        flex-direction: column;
+        gap: 12px;
+    }
+}

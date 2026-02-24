@@ -1,0 +1,40 @@
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 100px 24px;
+    font-family: var(--font-inter), sans-serif;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.lastUpdated {
+    color: #888;
+    margin-bottom: 48px;
+    font-size: 0.9rem;
+}
+
+.content {
+    line-height: 1.8;
+    color: #333;
+}
+
+.section {
+    margin-bottom: 40px;
+}
+
+.section h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #1a1a2e;
+}
+
+.section p {
+    margin-bottom: 16px;
+    color: #555;
+}

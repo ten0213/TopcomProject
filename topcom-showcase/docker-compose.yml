@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  backend:
+    image: my-spring-app # Replace with actual backend image name if different
+    container_name: backend
+    restart: always
+    ports:
+      - "8088:8088"
+    environment:
+      - SPRING_PROFILES_ACTIVE=prod
+      # Add other backend environment variables here
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: frontend
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    depends_on:
+      - backend

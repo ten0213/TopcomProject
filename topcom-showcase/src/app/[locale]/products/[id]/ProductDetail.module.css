@@ -1,0 +1,463 @@
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 120px 24px 80px;
+    min-height: 100vh;
+    background-color: var(--background);
+}
+
+.breadcrumb {
+    margin-bottom: 40px;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.breadcrumb a {
+    color: #555;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.breadcrumb a:hover {
+    color: var(--primary);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 80px;
+}
+
+.imageSection {
+    background-color: #f5f5f5;
+    border-radius: 24px;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.productImage {
+    font-size: 8rem;
+    font-weight: bold;
+    color: rgba(0,0,0,0.1);
+    letter-spacing: -2px;
+}
+
+.actualImage {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 20px;
+}
+
+.infoSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.categoryTag {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+
+.title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    letter-spacing: -1px;
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.stockInfo {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 32px;
+    padding: 8px 16px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.stockLow {
+    color: #dc2626;
+    background: #fef2f2;
+    font-weight: 600;
+}
+
+.description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 40px;
+    max-width: 500px;
+}
+
+.actionsWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.quantityControl {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 0;
+}
+
+.quantityLabel {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.quantityInput {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 24px;
+    padding: 4px;
+    background: white;
+}
+
+.qtyBtn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.qtyBtn:hover:not(:disabled) {
+    background-color: #f0f0f0;
+}
+
+.qtyBtn:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.qtyValue {
+    width: 40px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.actions {
+    display: flex;
+    gap: 16px;
+}
+
+.cartButton {
+    background-color: white;
+    color: black;
+    border: 1px solid #ddd;
+    padding: 16px 48px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.cartButton:hover:not(:disabled) {
+    background-color: #f5f5f5;
+    transform: translateY(-2px);
+}
+
+.buyButton {
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    padding: 16px 48px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.buyButton:hover:not(:disabled) {
+    background-color: #333;
+    transform: translateY(-2px);
+}
+
+.soldOutBadge {
+    display: inline-block;
+    background-color: #dc2626;
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 700;
+    padding: 8px 20px;
+    border-radius: 8px;
+    letter-spacing: 1px;
+}
+
+.disabledButton {
+    opacity: 0.4;
+    cursor: not-allowed !important;
+    pointer-events: none;
+}
+
+.detailsGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    margin-top: 80px;
+    padding-top: 80px;
+    border-top: 1px solid #eee;
+}
+
+.sectionTitle {
+    font-size: 2rem;
+    margin-bottom: 32px;
+}
+
+.featureList {
+    list-style: none;
+    padding: 0;
+}
+
+.featureList li {
+    padding: 16px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.emptyText {
+    font-size: 1rem;
+    color: #999;
+    padding: 24px 0;
+}
+
+.specTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.specTable tr {
+    border-bottom: 1px solid #eee;
+}
+
+.specTable th {
+    text-align: left;
+    padding: 16px 0;
+    color: #666;
+    font-weight: 500;
+    width: 40%;
+}
+
+.specTable td {
+    padding: 16px 0;
+    color: #000;
+    font-weight: 600;
+}
+
+/* Detail Images Section */
+.detailImagesContainer {
+    width: 100%;
+    margin-top: 20px;
+    padding-top: 20px;
+}
+
+.detailHeader {
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+.detailHeader h3 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.detailImagesWrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative; /* For gradient overlay */
+}
+
+.detailImagesWrapper.collapsed {
+    max-height: 800px;
+    overflow: hidden;
+}
+
+.detailImagesWrapper.expanded {
+    max-height: none !important;
+    overflow: visible !important;
+    height: auto !important;
+}
+
+.detailImagesWrapper img {
+    margin: 0;
+    padding: 0;
+    display: block;
+    max-width: 100%; /* Ensure images don't overflow */
+    width: 100%;
+    height: auto;
+}
+
+.gradientOverlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,1));
+    pointer-events: none;
+}
+
+.expandButtonWrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    padding-bottom: 40px;
+}
+
+.expandButton {
+    background-color: white;
+    color: var(--primary, #0070f3);
+    border: 1px solid var(--primary, #0070f3);
+    padding: 12px 32px;
+    border-radius: 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.expandButton:hover {
+    background-color: #f0f7ff;
+}
+
+.textDescription {
+    padding: 40px 0;
+    text-align: center;
+    color: #666;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.htmlDescription {
+    padding: 20px 0;
+    width: 100%;
+}
+
+.htmlDescription table {
+    width: 100% !important;
+    max-width: 100% !important;
+    border-collapse: collapse;
+}
+
+.htmlDescription img {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Tab Navigation */
+.tabSentinel {
+    height: 0;
+    width: 100%;
+}
+
+.tabNav {
+    background-color: var(--background, #fff);
+    border-bottom: 1px solid #e0e0e0;
+    z-index: 100;
+    transition: box-shadow 0.2s;
+}
+
+.tabNavSticky {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.tabNavInner {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    padding: 0 24px;
+}
+
+.tabButton {
+    flex: 1;
+    padding: 16px 0;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #888;
+    cursor: pointer;
+    transition: color 0.2s, border-color 0.2s;
+    text-align: center;
+}
+
+.tabButton:hover {
+    color: #333;
+}
+
+.tabButtonActive {
+    color: #000;
+    font-weight: 700;
+    border-bottom-color: #000;
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .imageSection {
+        height: 400px;
+    }
+
+    .title {
+        font-size: 2.5rem;
+    }
+
+    .detailsGrid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}

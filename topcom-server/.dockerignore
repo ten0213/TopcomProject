@@ -1,0 +1,14 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+**/target/
+.git
+.gitignore
+**/.vscode
+**/.idea
+**/*.DS_Store
+**/npm-debug.log
+**/yarn-error.log
+README.md
+HELP.md
+.gitattributes

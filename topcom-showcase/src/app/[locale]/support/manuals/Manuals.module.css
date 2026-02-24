@@ -1,0 +1,130 @@
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 24px;
+    font-family: var(--font-inter), sans-serif;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.searchBox {
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto 60px;
+    background: #fff;
+    border-radius: 50px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.searchInput {
+    flex: 1;
+    padding: 16px 24px;
+    border: none;
+    font-size: 1rem;
+    outline: none;
+}
+
+.searchButton {
+    padding: 16px 24px;
+    background: var(--primary);
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.categories {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.categorySection {
+    background: #f9f9fb;
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.categoryTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: #333;
+}
+
+.manualGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.manualCard {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s;
+}
+
+.manualCard:hover {
+    transform: translateY(-3px);
+}
+
+.docIcon {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+}
+
+.manualName {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #333;
+}
+
+.downloadLinks {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.downloadLink {
+    padding: 8px 16px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: transform 0.2s;
+}
+
+.downloadLink:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 2rem;
+    }
+
+    .categorySection {
+        padding: 24px;
+    }
+}
